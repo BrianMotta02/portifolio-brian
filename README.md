@@ -36,3 +36,7 @@ npm run start
   (`git remote add origin ...`).
 - Deploy ainda não configurado — recomendado usar Vercel (grátis, integração
   nativa com Next.js).
+- Riqueza visual prevista no spec original (mockups estilizados de tela/
+  dashboard nos cases, ilustrações customizadas por serviço, blocos de
+  "código digitando") ainda não implementada — a v1 atual é só texto/cards.
+  Ver `docs/superpowers/specs/2026-07-17-portfolio-design.md`, seção 3.
