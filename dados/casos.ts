@@ -4,6 +4,12 @@ export interface Caso {
   titulo: string
   descricao: string
   resultado: string
+  metrica?: {
+    de: number
+    para: number
+    sufixo: string
+    rotulo: string
+  }
 }
 
 export const casos: Caso[] = [
@@ -15,6 +21,7 @@ export const casos: Caso[] = [
       'Uma tarefa que uma pessoa da equipe realizava manualmente todos os dias foi transformada em uma automação executada pelo sistema.',
     resultado:
       'De ~3h de trabalho manual por dia para uma automação que roda sozinha em cerca de 2h — a pessoa responsável ficou livre pra atuar em outras atividades.',
+    metrica: { de: 3, para: 2, sufixo: 'h/dia', rotulo: 'tempo do processo' },
   },
   {
     id: 'extracao-nota-fiscal',
