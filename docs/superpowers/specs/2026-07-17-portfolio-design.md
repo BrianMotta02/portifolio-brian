@@ -1,5 +1,7 @@
 # Portfólio pessoal de serviços de tecnologia — Design
 
+**Marca:** Motta Systems (ver seção 6).
+
 ## 1. Objetivo & Posicionamento
 
 Site pessoal, página única, moderno e fluido, para atrair pequenas, médias e
@@ -80,12 +82,57 @@ não-concorrência antes de divulgar publicamente e comercializar os serviços.
 
 ## 5. Em aberto / próximos passos
 
-- **Nome da marca/empresa**: ainda não definido. Pode ser discutido durante
-  a implementação ou antes dela.
-- **Paleta de cor específica**: não definida com precisão (só a direção
-  "1 cor de destaque vibrante + neutros claros"); pode ser refinada durante
-  a implementação/mockup visual.
-- **Conteúdo exato dos cases**: autor tem lista de projetos reais (Unimed
-  Litoral e Grupo Koch) a serem generalizados/anonimizados; textos finais de
-  cada case serão redigidos na fase de implementação, seguindo a regra de
-  anonimização da seção 2.
+- ~~Nome da marca/empresa~~ — resolvido, ver seção 6: **Motta Systems**.
+- ~~Conteúdo exato dos cases~~ — resolvido e implementado (v1 já no ar).
+- **Paleta de cor**: base mantida (`#4F46E5`/`#4338CA`), mas ver seção 6 para
+  a paleta escura complementar usada nas seções de fundo escuro.
+- Riqueza visual adicional além do que está na seção 6 (ex: mais variações
+  de ilustração) pode ser refinada em uma v3 futura, sem necessidade
+  imediata.
+
+## 6. Redesign visual v2 — "Canvas tech escuro + conteúdo claro" (aprovado em 2026-07-17)
+
+A v1 (implementada e publicada) seguiu a seção 3 (base clara em todas as
+seções). Após ver o resultado rodando, o autor achou o visual básico demais
+e pediu um sistema visual mais estiloso e interativo. Esta seção **substitui
+a seção 3** como direção visual vigente.
+
+**Marca:** Motta Systems (nome escolhido entre várias opções — ver histórico
+da conversa; testado contra o critério "soa bem numa frase tipo 'fechamos
+contrato com a Motta Systems'").
+
+**Conceito:** alternância de seções de fundo escuro (com o motivo visual de
+rede de nós conectados — reforça literalmente a proposta de "integração de
+sistemas") e seções de fundo claro (como respiro visual), em vez de um site
+inteiro claro ou inteiro escuro.
+
+| Seção | Fundo | Elemento interativo/visual |
+|---|---|---|
+| Hero | Escuro (`#0b0b14`), rede de nós SVG animada | Nós reagem sutilmente ao movimento do mouse (parallax leve) |
+| Pra quem é | Claro (mantém v1) | — |
+| Serviços | Escuro, mesma linguagem de nós | Cards com borda que acende (glow) no hover; linhas finas conectando os cards, tipo circuito |
+| Como funciona | Claro (mantém v1) | Linha de progresso que se desenha (SVG path animado) conforme o usuário rola a página, ligando as 4 etapas em sequência |
+| Cases | Escuro | Métricas numéricas dos resultados (ex.: "3h → 2h") com efeito de contagem animada ao entrar na viewport |
+| Sobre mim | Claro (mantém v1) | — |
+| Contato | Escuro, rede de nós (fecha o site como abriu) | Botão de WhatsApp com pulso/glow discreto e contínuo |
+
+**Paleta escura complementar:** fundo `#0b0b14`/`#0f1029`, nós/linhas em tons
+de indigo/roxo/ciano (`#4F46E5`, `#8b5cf6`, `#22d3ee`), texto branco/cinza
+claro sobre o fundo escuro. Cor de destaque `#4F46E5` mantida como fio
+condutor entre seções claras e escuras.
+
+**Motion/interatividade:**
+- Rede de nós: SVG com linhas e círculos, leve animação contínua (não
+  dependente de scroll) + resposta sutil ao mouse no Hero/Contato.
+- Cards (Serviços/Cases): glow de borda no hover via Tailwind/Framer Motion,
+  sem necessidade de JS além do já usado.
+- Linha de progresso em Como Funciona: SVG `path` com `strokeDashoffset`
+  animado por scroll (Framer Motion `useScroll`/`useTransform`).
+- Contagem numérica em Cases: hook simples de animação de número ao entrar
+  na viewport (reaproveita o gatilho de `whileInView` já usado em
+  `AnimacaoAoRolar`).
+
+**Acessibilidade/performance a observar na implementação:** contraste de
+texto branco sobre fundo escuro (`#0b0b14`) deve atender contraste mínimo
+AA; animações contínuas (rede de nós, glow) devem respeitar
+`prefers-reduced-motion` e não pesar o Lighthouse/performance da página.
