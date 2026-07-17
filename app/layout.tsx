@@ -1,9 +1,22 @@
+import type { Metadata } from 'next'
+import { Inter, Sora } from 'next/font/google'
 import './globals.css'
+
+const fonteCorpo = Inter({ subsets: ['latin'], variable: '--fonte-corpo' })
+const fonteTitulo = Sora({ subsets: ['latin'], variable: '--fonte-titulo' })
+
+export const metadata: Metadata = {
+  title: 'Brian — Automação, Integração de Sistemas e IA sob medida',
+  description:
+    'Desenvolvo automações, integrações entre sistemas e soluções com IA sob medida para pequenas, médias e grandes empresas.',
+}
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pt-BR">
-      <body>{children}</body>
+      <body className={`${fonteCorpo.variable} ${fonteTitulo.variable} font-sans antialiased text-gray-900`}>
+        {children}
+      </body>
     </html>
   )
 }
