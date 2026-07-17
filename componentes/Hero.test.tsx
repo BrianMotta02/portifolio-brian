@@ -3,6 +3,11 @@ import { describe, expect, it } from 'vitest'
 import { Hero } from './Hero'
 
 describe('Hero', () => {
+  it('mostra o selo da marca', () => {
+    render(<Hero />)
+    expect(screen.getByText('Motta Systems')).toBeInTheDocument()
+  })
+
   it('mostra o título principal', () => {
     render(<Hero />)
     expect(
