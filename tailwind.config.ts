@@ -7,6 +7,10 @@ const config: Config = {
       colors: {
         destaque: '#4F46E5',
         destaqueEscuro: '#4338CA',
+        fundoEscuro: '#0b0b14',
+        fundoEscuroAlt: '#0f1029',
+        noRoxo: '#8b5cf6',
+        noCiano: '#22d3ee',
       },
       fontFamily: {
         sans: ['var(--fonte-corpo)'],
