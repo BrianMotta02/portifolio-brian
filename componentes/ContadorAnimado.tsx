@@ -1,7 +1,7 @@
 'use client'
 
-import { useEffect, useState } from 'react'
-import { animate } from 'framer-motion'
+import { useEffect, useRef, useState } from 'react'
+import { animate, useInView } from 'framer-motion'
 
 interface ContadorAnimadoProps {
   de: number
@@ -10,6 +10,8 @@ interface ContadorAnimadoProps {
 }
 
 export function ContadorAnimado({ de, para, sufixo }: ContadorAnimadoProps) {
+  const referencia = useRef<HTMLSpanElement>(null)
+  const estaNaViewport = useInView(referencia, { once: true, amount: 0.5 })
   const [valorAtual, setValorAtual] = useState(de)
 
   useEffect(() => {
@@ -22,6 +24,8 @@ export function ContadorAnimado({ de, para, sufixo }: ContadorAnimadoProps) {
       return
     }
 
+    if (!estaNaViewport) return
+
     const controles = animate(de, para, {
       duration: 1.2,
       ease: 'easeOut',
@@ -29,10 +33,10 @@ export function ContadorAnimado({ de, para, sufixo }: ContadorAnimadoProps) {
     })
 
     return () => controles.stop()
-  }, [de, para])
+  }, [de, para, estaNaViewport])
 
   return (
-    <span>
+    <span ref={referencia}>
       {valorAtual}
       {sufixo}
     </span>
