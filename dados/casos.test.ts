@@ -32,9 +32,21 @@ describe('casos', () => {
     })
   })
 
-  it('os outros 3 cases não têm métrica numérica (sem número inventado)', () => {
-    const semMetrica = casos.filter((c) => c.id !== 'reducao-tarefa-manual')
-    expect(semMetrica).toHaveLength(3)
+  it('o case de nota fiscal tem a métrica numérica real (240min para 10min)', () => {
+    const casoDeNotaFiscal = casos.find((c) => c.id === 'extracao-nota-fiscal')
+    expect(casoDeNotaFiscal?.metrica).toEqual({
+      de: 240,
+      para: 10,
+      sufixo: 'min/dia',
+      rotulo: 'tempo de lançamento manual',
+    })
+  })
+
+  it('os outros 2 cases não têm métrica numérica (sem número inventado)', () => {
+    const semMetrica = casos.filter(
+      (c) => c.id !== 'reducao-tarefa-manual' && c.id !== 'extracao-nota-fiscal'
+    )
+    expect(semMetrica).toHaveLength(2)
     semMetrica.forEach((caso) => expect(caso.metrica).toBeUndefined())
   })
 })

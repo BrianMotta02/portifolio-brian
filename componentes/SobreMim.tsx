@@ -11,8 +11,8 @@ export function SobreMim() {
           trabalho reais.
         </p>
         <p className="text-gray-600 mb-4">
-          Atuo direto do início ao fim de cada projeto — do entendimento do processo até o sistema
-          rodando em produção — sem intermediários.
+          Atuo direto do início ao fim de cada projeto, do entendimento do processo até o sistema
+          rodando em produção, sem intermediários.
         </p>
         <p className="text-gray-600">
           Stack: Node.js, Python, Oracle/SQL, integrações SOAP/REST, RPA, IA generativa aplicada a

@@ -22,7 +22,7 @@ export function Hero() {
           </h1>
           <p className="text-lg text-gray-300 max-w-2xl mb-8">
             Desenvolvo automações, integrações entre sistemas e soluções com IA sob medida pro seu
-            processo — pra pequenas, médias e grandes empresas.
+            processo, pra pequenas, médias e grandes empresas.
           </p>
           <a
             href={linkWhatsapp}

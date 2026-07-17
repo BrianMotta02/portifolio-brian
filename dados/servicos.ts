@@ -10,7 +10,7 @@ export const servicos: Servico[] = [
     id: 'automacao',
     titulo: 'Automação/RPA',
     descricao:
-      'Substituo tarefas manuais e repetitivas — leitura de arquivos, digitação, conferência — por robôs que rodam sozinhos, liberando sua equipe pra outras atividades.',
+      'Substituo tarefas manuais e repetitivas, como leitura de arquivos, digitação e conferência, por robôs que rodam sozinhos, liberando sua equipe pra outras atividades.',
     precoApartirDe: 'A partir de R$ 1.199',
   },
   {
@@ -31,7 +31,7 @@ export const servicos: Servico[] = [
     id: 'crm-erp',
     titulo: 'CRM/ERP sob Medida',
     descricao:
-      'Construo sistemas internos — CRM, ERP, dashboards de gestão — sob medida quando a ferramenta pronta não serve pro seu processo.',
+      'Construo sistemas internos, como CRM, ERP e dashboards de gestão, sob medida quando a ferramenta pronta não serve pro seu processo.',
     precoApartirDe: 'A partir de R$ 8.000',
   },
 ]

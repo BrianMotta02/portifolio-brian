@@ -6,7 +6,7 @@ const fonteCorpo = Inter({ subsets: ['latin'], variable: '--fonte-corpo' })
 const fonteTitulo = Sora({ subsets: ['latin'], variable: '--fonte-titulo' })
 
 export const metadata: Metadata = {
-  title: 'Motta Systems — Automação, Integração de Sistemas e IA sob medida',
+  title: 'Motta Systems: Automação, Integração de Sistemas e IA sob medida',
   description:
     'Motta Systems desenvolve automações, integrações entre sistemas e soluções com IA sob medida para pequenas, médias e grandes empresas.',
 }
