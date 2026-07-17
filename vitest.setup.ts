@@ -10,7 +10,6 @@ class IntersectionObserverMock {
 globalThis.IntersectionObserver = IntersectionObserverMock
 
 if (!window.matchMedia) {
-  // @ts-expect-error - polyfill simplificado só pro ambiente de teste
   window.matchMedia = (query: string) => ({
     matches: false,
     media: query,
