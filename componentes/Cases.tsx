@@ -4,9 +4,11 @@ import { ContadorAnimado } from './ContadorAnimado'
 
 export function Cases() {
   return (
-    <section id="cases" className="bg-fundoEscuro px-6 md:px-16 py-24">
+    <section id="cases" className="bg-fundoEscuro px-6 md:px-16 py-28">
       <AnimacaoAoRolar>
-        <h2 className="font-titulo text-3xl font-bold mb-12 text-center text-white">Cases</h2>
+        <h2 className="font-titulo text-3xl md:text-4xl font-bold mb-16 text-center text-white">
+          Cases
+        </h2>
         <div className="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
           {casos.map((caso) => (
             <div

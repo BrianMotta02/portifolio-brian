@@ -10,15 +10,15 @@ export function Contato() {
   return (
     <section
       id="contato"
-      className="relative overflow-hidden bg-fundoEscuro px-6 md:px-16 py-24 text-white text-center"
+      className="relative overflow-hidden bg-fundoEscuro px-6 md:px-16 py-32 text-white text-center"
     >
       <RedeDeNos />
       <div className="relative z-10">
         <AnimacaoAoRolar>
-          <h2 className="font-titulo text-3xl font-bold mb-4">
+          <h2 className="font-titulo text-3xl md:text-5xl font-bold mb-4 max-w-3xl mx-auto">
             Tem um processo manual ou ideia de sistema pra construir?
           </h2>
-          <p className="text-gray-300 mb-8">Vamos conversar.</p>
+          <p className="text-gray-300 mb-8 text-lg">Vamos conversar.</p>
           <a
             href={linkWhatsapp}
             target="_blank"

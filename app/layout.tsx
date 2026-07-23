@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import { Inter, Sora } from 'next/font/google'
+import { Header } from '@/componentes/Header'
+import { SinalDeFluxo } from '@/componentes/SinalDeFluxo'
 import './globals.css'
 
 const fonteCorpo = Inter({ subsets: ['latin'], variable: '--fonte-corpo' })
@@ -14,7 +16,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="pt-BR">
-      <body className={`${fonteCorpo.variable} ${fonteTitulo.variable} font-sans antialiased text-gray-900`}>
+      <body className={`${fonteCorpo.variable} ${fonteTitulo.variable} font-sans antialiased text-white`}>
+        <Header />
+        <SinalDeFluxo />
         {children}
       </body>
     </html>

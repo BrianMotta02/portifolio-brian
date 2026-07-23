@@ -8,20 +8,19 @@ export function Hero() {
   return (
     <section
       id="inicio"
-      className="relative min-h-screen overflow-hidden bg-fundoEscuro flex flex-col justify-center px-6 md:px-16"
+      className="relative min-h-screen overflow-hidden bg-fundoEscuro flex flex-col justify-center px-6 md:px-16 pt-20"
     >
       <RedeDeNos />
       <div className="relative z-10">
         <AnimacaoAoRolar>
-          <p className="text-sm font-bold tracking-wide text-white mb-2">Motta Systems</p>
-          <p className="text-destaque font-semibold uppercase tracking-wide mb-4">
+          <p className="text-noCiano font-semibold uppercase tracking-widest text-sm mb-5">
             Automação, integração e IA aplicada ao seu negócio
           </p>
-          <h1 className="font-titulo text-4xl md:text-6xl font-bold max-w-3xl mb-6 text-white">
+          <h1 className="font-titulo text-4xl md:text-6xl lg:text-7xl font-bold leading-[1.1] max-w-4xl mb-6 text-white">
             Seus sistemas não conversam entre si? Seu time perde horas em tarefa manual todo dia?
           </h1>
           <p className="text-lg text-gray-300 max-w-2xl mb-8">
-            Desenvolvo automações, integrações entre sistemas e soluções com IA sob medida pro seu
+            Desenvolvemos automações, integrações entre sistemas e soluções com IA sob medida pro seu
             processo, pra pequenas, médias e grandes empresas.
           </p>
           <a

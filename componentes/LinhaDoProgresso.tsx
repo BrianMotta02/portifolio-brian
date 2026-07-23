@@ -25,7 +25,7 @@ export function LinhaDoProgresso({ children }: LinhaDoProgressoProps) {
         viewBox="0 0 100 1"
         preserveAspectRatio="none"
       >
-        <line x1="0" y1="0.5" x2="100" y2="0.5" stroke="#e5e7eb" strokeWidth="1" />
+        <line x1="0" y1="0.5" x2="100" y2="0.5" stroke="#ffffff" strokeOpacity="0.15" strokeWidth="1" />
         <motion.line
           x1="0"
           y1="0.5"
