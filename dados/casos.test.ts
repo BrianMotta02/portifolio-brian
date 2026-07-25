@@ -37,7 +37,7 @@ describe('casos', () => {
     expect(casoDeNotaFiscal?.metrica).toEqual({
       de: 240,
       para: 10,
-      sufixo: 'min/dia',
+      sufixo: 'min/nota',
       rotulo: 'tempo de lançamento manual',
     })
   })

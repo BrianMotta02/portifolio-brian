@@ -27,7 +27,7 @@ export function ContadorAnimado({ de, para, sufixo }: ContadorAnimadoProps) {
     if (!estaNaViewport) return
 
     const controles = animate(de, para, {
-      duration: 1.2,
+      duration: 2.8,
       ease: 'easeOut',
       onUpdate: (valor) => setValorAtual(Math.round(valor)),
     })
