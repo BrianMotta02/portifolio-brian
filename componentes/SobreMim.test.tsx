@@ -5,7 +5,7 @@ import { SobreMim } from './SobreMim'
 describe('SobreMim', () => {
   it('mostra o título da seção e a stack técnica', () => {
     render(<SobreMim />)
-    expect(screen.getByRole('heading', { name: /sobre mim/i })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: /sobre nós/i })).toBeInTheDocument()
     expect(screen.getByText(/node\.js, python, oracle\/sql/i)).toBeInTheDocument()
   })
 })

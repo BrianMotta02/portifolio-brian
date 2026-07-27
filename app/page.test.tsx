@@ -10,7 +10,7 @@ describe('Home', () => {
     expect(screen.getByRole('heading', { name: /serviços/i })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: /como funciona/i })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: /cases/i })).toBeInTheDocument()
-    expect(screen.getByRole('heading', { name: /sobre mim/i })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: /sobre nós/i })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: /processo manual ou ideia de sistema/i })).toBeInTheDocument()
   })
 })

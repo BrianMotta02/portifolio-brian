@@ -7,7 +7,7 @@ export interface EtapaComoFunciona {
 export const etapasComoFunciona: EtapaComoFunciona[] = [
   {
     numero: 1,
-    titulo: 'Você me chama no WhatsApp',
+    titulo: 'Você nos chama no WhatsApp',
     descricao: 'Conta o processo manual ou a ideia de sistema que precisa sair do papel.',
   },
   {
@@ -17,12 +17,12 @@ export const etapasComoFunciona: EtapaComoFunciona[] = [
   },
   {
     numero: 3,
-    titulo: 'Desenvolvo a solução',
-    descricao: 'Você acompanha o progresso e tira dúvidas direto comigo, sem intermediários.',
+    titulo: 'Desenvolvemos a solução',
+    descricao: 'Você acompanha o progresso e tira dúvidas direto conosco, sem intermediários.',
   },
   {
     numero: 4,
-    titulo: 'Entrego funcionando',
+    titulo: 'Entregamos funcionando',
     descricao: 'Sistema ou automação no ar, com o suporte necessário pra ajustes iniciais.',
   },
 ]

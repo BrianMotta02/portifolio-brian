@@ -9,7 +9,7 @@ const secoes = [
   { id: 'servicos', rotulo: 'Serviços' },
   { id: 'como-funciona', rotulo: 'Como funciona' },
   { id: 'cases', rotulo: 'Cases' },
-  { id: 'sobre-mim', rotulo: 'Sobre mim' },
+  { id: 'sobre-mim', rotulo: 'Sobre nós' },
   { id: 'contato', rotulo: 'Contato' },
 ]
 
