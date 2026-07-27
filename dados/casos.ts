@@ -29,8 +29,9 @@ export const casos: Caso[] = [
     titulo: 'Leitura automática de nota fiscal recebida por e-mail',
     descricao:
       'Notas fiscais chegavam por e-mail e eram lançadas manualmente no sistema. Uma automação com IA passou a ler o PDF, extrair os dados e integrar direto ao ERP.',
-    resultado: 'De 4h de trabalho manual por nota para cerca de 10min, só de conferência rápida.',
-    metrica: { de: 240, para: 10, sufixo: 'min/nota', rotulo: 'tempo de lançamento manual' },
+    resultado:
+      'De 10min de trabalho manual por nota para 0, o processo roda sozinho e o colaborador foca em outra atividade.',
+    metrica: { de: 10, para: 0, sufixo: 'min/nota', rotulo: 'tempo de lançamento manual' },
   },
   {
     id: 'integracao-pedidos-erp',

@@ -32,11 +32,11 @@ describe('casos', () => {
     })
   })
 
-  it('o case de nota fiscal tem a métrica numérica real (240min para 10min)', () => {
+  it('o case de nota fiscal tem a métrica numérica real (10min para 0min)', () => {
     const casoDeNotaFiscal = casos.find((c) => c.id === 'extracao-nota-fiscal')
     expect(casoDeNotaFiscal?.metrica).toEqual({
-      de: 240,
-      para: 10,
+      de: 10,
+      para: 0,
       sufixo: 'min/nota',
       rotulo: 'tempo de lançamento manual',
     })
