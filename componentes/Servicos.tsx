@@ -59,6 +59,9 @@ export function Servicos() {
             Serviços
           </h2>
         </AnimacaoAoRolar>
+        <div className="sticky top-20 z-20 mb-6 flex justify-center lg:hidden">
+          <NotebookServicos servicoAtivoId={servicoAtivoId} compacto />
+        </div>
         <div className="grid lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
           <div className="flex flex-col gap-6">
             {servicos.map((servico) => (

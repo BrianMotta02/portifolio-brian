@@ -18,4 +18,10 @@ describe('NotebookServicos', () => {
     render(<NotebookServicos servicoAtivoId="inexistente" />)
     expect(screen.getByText('Robô')).toBeInTheDocument()
   })
+
+  it('modo compacto renderiza a mesma tela sem a moldura de notebook', () => {
+    render(<NotebookServicos servicoAtivoId="crm-erp" compacto />)
+    expect(screen.getByTestId('notebook-servicos-compacto')).toBeInTheDocument()
+    expect(screen.queryByTestId('notebook-servicos')).not.toBeInTheDocument()
+  })
 })

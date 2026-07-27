@@ -110,9 +110,32 @@ const telasPorServico: Record<string, React.ReactNode> = {
 
 interface NotebookServicosProps {
   servicoAtivoId: string
+  compacto?: boolean
 }
 
-export function NotebookServicos({ servicoAtivoId }: NotebookServicosProps) {
+export function NotebookServicos({ servicoAtivoId, compacto = false }: NotebookServicosProps) {
+  if (compacto) {
+    return (
+      <div
+        data-testid="notebook-servicos-compacto"
+        className="relative h-36 w-full max-w-sm overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-[#12121c] to-[#0b0b14] shadow-lg shadow-black/40"
+      >
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={servicoAtivoId}
+            initial={{ opacity: 0, scale: 0.92 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.92 }}
+            transition={{ duration: 0.3 }}
+            className="absolute inset-0 flex scale-75 items-center justify-center p-2"
+          >
+            {telasPorServico[servicoAtivoId] ?? telasPorServico.automacao}
+          </motion.div>
+        </AnimatePresence>
+      </div>
+    )
+  }
+
   return (
     <div data-testid="notebook-servicos" className="flex flex-col items-center">
       <div className="relative w-[22rem] rounded-t-2xl border-[6px] border-b-0 border-[#2a2a38] bg-[#0b0b14]">
